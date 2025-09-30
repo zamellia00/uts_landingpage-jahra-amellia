@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body {
+
+    font-family: "Montserrat", sans-serif;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+}
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background-color: black;
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+.header .logo {
+    font-size: 25px;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s ease;
+} 
+.header .logo span {
+    color: white;
+}
+.header .logo:hover { 
+    color: white;
+    text-shadow: 0 0 25px black, 0 0 50px black;
+    transform: scale(1.1);
+}
+.header .navbar a {
+    font-size: 18px;
+    color: white;
+    font-weight: 500;
+    margin: 0 20px;
+    border-bottom: 3px solid transparent;
+    transition: 0.3s ease;
+}
+.header .navbar a:hover {
+    color: white;
+    border-bottom: 3px solid white;
+
+}
+.about .about-img{
+    width: 100px;
+    height: 30px;
+    display: flex;
+    gap: 10px;
+}
+card {
+    overflow: hidden;
+    position: relative;
+    z-index: 3;
+    width: 94%;
+    margin: 0 20px;
+    padding: 170px 30px 54px;
+    border-radius: 24px;
+    background: #fff;
+    text-align: center;
+    box-shadow: 0 100px 100px rgb(0 0 0/10%);
+}
+
+form{
+    margin: 0 0 44px;
+    display: grid;
+    gap: 12px;
+}
+.form :is(input, button){
+    width: 100%;
+    height: 56px;
+    border-radius: 28px;
+    font-size: 16px;
+    font-family: inherit;
+}
+.form > input {
+    border: 0;
+    padding: 0 22px;
+    color: #222;
+    background: #ededed;
+}
+.form > button{
+    border: 0;
+    color: #f9f9f9;
+    background: #216cef;
+    display: grid;
+    place-items: center;
+    font-weight: 500;
+    cursor: pointer;
+}
+.card > footer{
+    color: #a1a1a1;
+}
+.card > footer > a{
+    color: #216ce7;
+}
